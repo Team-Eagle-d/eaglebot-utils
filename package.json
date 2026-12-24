@@ -1,0 +1,29 @@
+{
+  "name": "@eaglebot/utils",
+  "module": "./src/index.ts",
+  "type": "module",
+  "private": true,
+  "files": [
+    "package.json",
+    "README.md",
+    "tsconfig.json",
+    "src"
+  ],
+  "scripts": {
+    "lint": "bun x --bun eslint .",
+    "format": "bun x --bun eslint . --fix",
+    "typecheck": "tsc --noEmit --project ./tsconfig.build.json"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^5.10.0",
+    "@suil0304/suil-lints": "https://github.com/suil0304/suil-lints/releases/download/v0.4.0/suil0304-suil-lints-0.4.0.tgz",
+    "@types/bun": "latest",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "eslint": "^10.13.0",
+    "typescript-eslint": "^8.72.1"
+  },
+  "peerDependencies": {
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  }
+}
